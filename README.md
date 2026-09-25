@@ -19,7 +19,7 @@ redirects, and unsafe network targets into one source-aware trust report.
 - Keeps TLS verification enabled and never rewrites content automatically
 
 ```yaml
-- uses: Aryalmilan-max/oss-link-auditor@v0.1.0
+- uses: Aryalmilan-max/oss-link-auditor@v0.1.1
   with:
     paths: |
       README.md
@@ -37,4 +37,3 @@ redirects, and unsafe network targets into one source-aware trust report.
 If the project is useful, try the
 [60-second demo](https://github.com/Aryalmilan-max/oss-link-auditor#see-it-in-60-seconds),
 open a focused issue, or contribute a test for a real maintainer workflow.
-
