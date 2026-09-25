@@ -1,0 +1,26 @@
+name: Audit profile links
+
+on:
+  push:
+    paths:
+      - README.md
+      - .github/workflows/link-audit.yml
+  pull_request:
+    paths:
+      - README.md
+      - .github/workflows/link-audit.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: Aryalmilan-max/oss-link-auditor@v0.1.0
+        with:
+          paths: README.md
+          fail-on-broken: "true"
+
