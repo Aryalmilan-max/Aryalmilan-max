@@ -1,39 +1,14 @@
 # Hi, I'm Milan Aryal 👋
 
-I build practical, transparent open-source tools that make repository
-maintenance safer and easier to review.
+I'm based in Kapilvastu, Nepal. I work with schools and small businesses on day-to-day technology decisions.
 
-## Featured project
+## [Dharma OS Nepal](https://github.com/Aryalmilan-max/dharma-os-nepal)
 
-[![OSS Link Auditor: Broken links. Visible redirects. Human review.](https://raw.githubusercontent.com/Aryalmilan-max/oss-link-auditor/main/assets/social-preview.png)](https://github.com/Aryalmilan-max/oss-link-auditor)
+Before a school buys a smart board, I want to know whether the classroom has reliable power, who will train the teachers, and who will fix it when something goes wrong.
 
-### [OSS Link Auditor](https://github.com/Aryalmilan-max/oss-link-auditor)
+I built Dharma OS to keep those questions, the answers and the documents behind them in one place. It runs offline in a browser.
 
-A dependency-free Python CLI and GitHub Action that turns broken links, silent
-redirects, and unsafe network targets into one source-aware trust report.
+- [Review a school’s ICT needs](https://github.com/Aryalmilan-max/dharma-os-nepal/blob/main/docs/packs/school/README.md)
+- [Check how Nepal’s QR payment growth was calculated](https://github.com/Aryalmilan-max/dharma-os-nepal/blob/main/docs/studies/qr-growth.md)
 
-- Reports the exact Markdown file and line for every finding
-- Separates healthy links, redirects, cross-host redirects, failures, and blocked targets
-- Produces text, Markdown, and JSON output for both humans and automation
-- Blocks private and loopback network targets by default
-- Keeps TLS verification enabled and never rewrites content automatically
-
-```yaml
-- uses: Aryalmilan-max/oss-link-auditor@v0.1.1
-  with:
-    paths: |
-      README.md
-      docs
-    fail-on-broken: "true"
-```
-
-## Engineering interests
-
-- Developer tools and maintainable command-line interfaces
-- Documentation quality and trustworthy automation
-- GitHub Actions and open-source contributor experience
-- Security-conscious network tooling
-
-If the project is useful, try the
-[60-second demo](https://github.com/Aryalmilan-max/oss-link-auditor#see-it-in-60-seconds),
-open a focused issue, or contribute a test for a real maintainer workflow.
+If you’ve used a checklist like this in Nepal, [tell me what’s missing](https://github.com/Aryalmilan-max/dharma-os-nepal/issues).
